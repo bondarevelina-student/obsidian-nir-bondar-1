@@ -1,1 +1,1 @@
-# obsidian-nir-bondar-1
+Привет, это тест# obsidian-nir-bondar-1
