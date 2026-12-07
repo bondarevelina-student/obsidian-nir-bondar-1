@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Attachments/Схема анализа.md",
+                "file": "05_Output/Аннотация.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Схема анализа"
+              "title": "Аннотация"
             }
           }
         ],
@@ -206,8 +206,10 @@
   },
   "active": "abe250f061a8cf9c",
   "lastOpenFiles": [
-    "схема анализа.jpg",
+    "04_Drafts/Черновик текста.md",
+    "05_Output/Аннотация.md",
     "_Templates/Шаблон анализа фрагмента.md",
+    "_Attachments/схема анализа.jpg",
     "_Attachments/Схема анализа.md",
     "03_Projects/План исследования.md",
     "02_Notes/Наблюдение 1. Взаимодействие языковых средств.md",
